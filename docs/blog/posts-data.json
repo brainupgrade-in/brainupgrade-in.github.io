@@ -1562,7 +1562,7 @@
     {
       "title": "LangGraph StateGraph: The Complete Production Guide for AI Agents 2026",
       "url": "/blog/posts/langgraph-stategraph-beginners-guide-2026.html",
-      "excerpt": "Learn LangGraph StateGraph in 2026: build real AI agents with nodes, edges and state management. Beginner guide with working code examples and enterprise patterns.",
+      "excerpt": "Learn LangGraph StateGraph in 2026: build real AI agents with nodes, edges and state management. Beginner guide with working code examples.",
       "category": "AI Engineering",
       "tags": [
         "LangGraph",
@@ -1594,7 +1594,7 @@
     {
       "title": "LangChain LCEL Guide 2026: Production Patterns That Separate AI From Toy Demos",
       "url": "/blog/posts/langchain-expression-language-lcel-guide-2026.html",
-      "excerpt": "Master LangChain LCEL in 2026: pipe syntax, parallel chains, streaming and fallback patterns. Real deployment patterns from enterprise experience.",
+      "excerpt": "Master LangChain LCEL in 2026: pipe syntax, parallel chains, streaming and fallback patterns from real enterprise deployments.",
       "category": "AI Engineering",
       "tags": [
         "LangChain",
@@ -1883,7 +1883,7 @@
     {
       "title": "Kubernetes Cost Optimization with AI Agents: Enterprise Playbook to Cut Cloud Spend in 2026",
       "url": "/blog/posts/kubernetes-cost-optimization-ai-agents-2026.html",
-      "excerpt": "How AI agents automate Kubernetes cost optimization in 2026: right-sizing, idle resource elimination and FinOps automation patterns that cut cloud spend.",
+      "excerpt": "Cut Kubernetes cloud spend with 7 AI agent automation patterns: right-sizing, idle resource elimination and FinOps in 2026.",
       "category": "Agentic AI",
       "tags": [
         "Kubernetes",
@@ -3160,7 +3160,7 @@
     {
       "title": "LangGraph vs CrewAI vs AutoGen: Best AI Agent Framework 2026 (Data-Driven Comparison)",
       "url": "/blog/posts/langgraph-vs-crewai-vs-autogen-comparison-2026.html",
-      "excerpt": "LangGraph vs CrewAI vs AutoGen 2026: real data on ROI, reliability and scalability. Code examples, benchmarks and decision matrix for your team.",
+      "excerpt": "LangGraph vs CrewAI vs AutoGen 2026: compare ROI, reliability and scalability with real code examples and decision matrix for your team.",
       "category": "DevOps & AI",
       "tags": [
         "LangGraph",
@@ -3326,7 +3326,7 @@
     {
       "title": "LangChain Complete Guide 2026: Build AI Applications from Scratch",
       "url": "/blog/posts/langchain-complete-guide-2026.html",
-      "excerpt": "LangChain 2026: build production AI agents with LCEL, LangGraph, RAG, and MCP. Hands-on guide from 25 years of enterprise architecture experience.",
+      "excerpt": "LangChain 2026: build production AI agents with LCEL, LangGraph, RAG and MCP. Step-by-step guide from 25 years enterprise architecture.",
       "category": "AI & Machine Learning",
       "tags": [
         "LangChain",
